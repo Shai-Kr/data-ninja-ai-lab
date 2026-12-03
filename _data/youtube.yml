@@ -13,6 +13,11 @@ channel:
 
 # Newest first. `post` = the blog article that goes with the video (shown as "Read the article").
 videos:
+  - id: "ueqCxFe_tI8"
+    title: "Fabric Apps: Save Data from Your App, with Permissions"
+    duration: "12:04"
+    tag: "Microsoft Fabric · Fabric apps"
+    post: "/blog/2026-11-15-power-bi-dashboard-in-vr-fabric-apps.html"
   - id: "xjxbHfnINy0"
     title: "Power BI Desktop for Apps: Build a Fabric App with AI"
     duration: "12:28"
