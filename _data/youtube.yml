@@ -13,6 +13,11 @@ channel:
 
 # Newest first. `post` = the blog article that goes with the video (shown as "Read the article").
 videos:
+  - id: "mV1OPelTtIQ"
+    title: "What Is Microsoft Fabric IQ? A Beginner's Guide + Real Demo"
+    duration: "12:24"
+    tag: "Microsoft Fabric · Fabric IQ · AI agents"
+    post: "/blog/2026-06-04-fabric-iq-ga-context-layer.html"
   - id: "ueqCxFe_tI8"
     title: "Fabric Apps: Save Data from Your App, with Permissions"
     duration: "12:04"

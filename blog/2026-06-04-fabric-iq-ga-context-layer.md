@@ -12,6 +12,8 @@ image: /assets/blog/fabric-iq-ga-context-layer/01-fabric-iq-context-layer-v3.png
 
 ![Fabric IQ context layer](../assets/blog/fabric-iq-ga-context-layer/01-fabric-iq-context-layer-v3.png)
 
+{% include yt-embed.html id="mV1OPelTtIQ" title="What Is Microsoft Fabric IQ? A Beginner's Guide + Real Demo" duration="12:24" kicker="Watch: Fabric IQ in plain words, with a small ontology built click by click" %}
+
 Fabric IQ becoming generally available is one of the Fabric milestones I was waiting for.
 
 Not because the industry needed another AI announcement.
