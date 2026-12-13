@@ -13,6 +13,10 @@ channel:
 
 # Newest first. `post` = the blog article that goes with the video (shown as "Read the article").
 videos:
+  - id: "-_3bV7lJmdg"
+    title: "Master Claude Duet in 15 Minutes: Full Tutorial + Comparison"
+    duration: "15:56"
+    tag: "Claude Duet · AI agents · Anthropic"
   - id: "mV1OPelTtIQ"
     title: "What Is Microsoft Fabric IQ? A Beginner's Guide + Real Demo"
     duration: "12:24"
