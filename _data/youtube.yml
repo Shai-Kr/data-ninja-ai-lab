@@ -13,6 +13,10 @@ channel:
 
 # Newest first. `post` = the blog article that goes with the video (shown as "Read the article").
 videos:
+  - id: "cSaRh_i1PDA"
+    title: "GPT-6.3 Watched a Video and Updated My Power BI Report"
+    duration: "14:08"
+    tag: "GPT-6.3 · ChatGPT · Fabric Warehouse · MCP"
   - id: "-_3bV7lJmdg"
     title: "Master Claude Duet in 15 Minutes: Full Tutorial + Comparison"
     duration: "15:56"
